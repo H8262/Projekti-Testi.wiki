@@ -100,7 +100,6 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
@@ -189,8 +188,6 @@ ohjelmiston osa-alueita/lohkoja?
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
-
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
 ### Käyttötapaus 1
 
