@@ -69,7 +69,7 @@ Sisällysluettelo ?
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
 Sidosryhmät (esimerkkejä)
-
+![](https://www.lucidchart.com/publicSegments/view/b5f4dbe3-ec93-468b-a018-0a173aea8b66/image.png)
 * [Linkki sidosryhmän omaan sivuun]()
 * Mungo consulting Oy, Palvelun tarjoaja
 * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
